@@ -1,4 +1,4 @@
-https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/wiki/_new# ISIS3710 - Wiki S1_E2
+ISIS3710 - Wiki S1_E2
 
 En esta wiki se deberán referenciar las evidencias del trabajo semanal del equipo. Para esto puede crear un título de tercer nivel (con ###) en la semana correspondiente y enlazar la información solicitada en las actividades de esa semana.
 
