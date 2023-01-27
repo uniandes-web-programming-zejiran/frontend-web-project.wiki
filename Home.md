@@ -12,7 +12,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 - Lost & Found (201923434): [PresentacionWeb.pptx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/10515147/PresentacionWeb.pptx)
 
-- Parconnec (201821059): [Pressentación-Parconnec](https://www.canva.com/design/DAFVfK0mF2I/ya0vcaSiAwj7HdP8lr240g/edit?utm_content=DAFVfK0mF2I&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
+- Parconnec (201821059): [Presentación-Parconnec](https://www.canva.com/design/DAFVfK0mF2I/ya0vcaSiAwj7HdP8lr240g/edit?utm_content=DAFVfK0mF2I&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 
 ## Semana 2
