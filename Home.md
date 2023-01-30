@@ -14,6 +14,13 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 - Parconnec (201821059): [Presentación-Parconnec](https://www.canva.com/design/DAFVfK0mF2I/6l0qLvNUiCqkvvsVE94-1Q/view?utm_content=DAFVfK0mF2I&utm_campaign=designshare&utm_medium=link&utm_source=publishsharelink)
 
+### Video - Propuesta proyecto consolidada
+
+- [URL](https://youtube.com/)
+
+### Lanzamiento ciclo 1
+
+
 
 ## Semana 2
 
