@@ -24,12 +24,12 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ****Líder del equipo:**** 
 
-| Apellido | Nombre | Usuario Uniandes | Usuario GitHub |
-|----------|--------|------------------|----------------|
-| Alegría  | Juan   | j.alegria        | zejiran        |
-|          |        |                  |                |
-|          |        |                  |                |
-|          |        |                  |                |
+| Apellido | Nombre  | Usuario Uniandes | Usuario GitHub |
+|----------|---------|------------------|----------------|
+| Alegría  | Juan    | j.alegria        | zejiran        |
+| Sánchez  | Cristian| ca.sanchezo1     | Panis26        |
+|          |         |                  |                |
+|          |         |                  |                |
 
 #### Reglas del equipo:
 
