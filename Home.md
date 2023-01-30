@@ -20,7 +20,30 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ### Lanzamiento ciclo 1
 
+#### Información del equipo
 
+****Líder del equipo:**** 
+
+| Apellido | Nombre | Usuario Uniandes | Usuario GitHub |
+|----------|--------|------------------|----------------|
+| Alegría  | Juan   | j.alegria        | zejiran        |
+|          |        |                  |                |
+|          |        |                  |                |
+|          |        |                  |                |
+
+#### Reglas del equipo:
+
+- Comunicación efectiva: Mantener un flujo constante de comunicación entre los miembros del equipo para mejorar la colaboración y la eficiencia. Métrica: tiempo de resolución de conflictos.
+
+- Responsabilidad colectiva: Cada miembro del equipo es responsable no solo de su propio trabajo sino también del éxito del proyecto en su conjunto. Métrica: tiempo de entrega y calidad del trabajo.
+
+- Adaptabilidad: Aceptar cambios en los requisitos y enfoques y ser capaces de trabajar en un entorno incierto. Métrica: tiempo de respuesta a cambios.
+
+- Enfoque en la usabilidad: Centrarse en las necesidades y expectativas del usuario final para asegurar la entrega de un producto de alta calidad. Métrica: satisfacción del usuario.
+
+- Trabajo en equipo: Fomentar la colaboración y el apoyo mutuo para alcanzar los objetivos comunes. Métrica: tiempo de resolución de problemas y calidad del trabajo en equipo.
+
+- Mejora continua: Buscar constantemente la mejora y la eficiencia en el proceso de desarrollo. Métrica: tiempo de entrega y eficiencia en el desarrollo.
 
 ## Semana 2
 
@@ -53,3 +76,5 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 ## Semana 16
 
 
+
+***
