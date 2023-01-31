@@ -22,7 +22,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 #### Información del equipo
 
-****Líder del equipo:**** 
+****Líder del equipo:**** @zejiran
 
 | Apellido | Nombre  | Usuario Uniandes | Usuario GitHub |
 |----------|---------|------------------|----------------|
