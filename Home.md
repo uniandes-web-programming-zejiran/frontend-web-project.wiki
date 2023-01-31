@@ -16,7 +16,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ### Video - Propuesta proyecto consolidada
 
-- [URL](https://youtube.com/)
+- [URL](https://youtu.be/7-Jg_hcedEQ)
 
 ### Lanzamiento ciclo 1
 
