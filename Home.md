@@ -29,7 +29,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 | Alegría  | Juan    | j.alegria        | zejiran        |
 | Sánchez  | Cristian| ca.sanchezo1     | Panis26        |
 | Molina   | Andres  | a.molinam        | amolinam8      |
-|          |         |                  |                |
+| Falla    | Camilo  | c.falla          | CamiloFallaM   |
 
 #### Reglas del equipo:
 
