@@ -48,6 +48,9 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 ## Semana 2
 
 ### UML Individual:
+201821059:
+
+<img width="444" alt="image" src="https://user-images.githubusercontent.com/69485845/216630166-ad4a4c21-85a5-4133-87a8-5f9246a03be6.png">
 
 
 
