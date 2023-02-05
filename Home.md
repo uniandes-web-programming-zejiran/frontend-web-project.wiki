@@ -56,7 +56,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 <img width="333" alt="uml-202011282" src="https://user-images.githubusercontent.com/30379522/216837996-60c6316a-7412-4672-a84c-a263b031b3a4.png">
 
 ##### 202022112:
-![uml](https://user-images.githubusercontent.com/74617788/216841283-260956be-8b4d-4ab0-99fc-c62ce076d9cd.png)
+![umlWeb](https://user-images.githubusercontent.com/74617788/216841385-ee8b6f96-2808-429c-b481-f23d0f1c9e86.jpeg)
 
 ## Semana 3
 
