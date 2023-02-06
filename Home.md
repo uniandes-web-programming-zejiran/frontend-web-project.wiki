@@ -59,7 +59,8 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 ![umlWeb](https://user-images.githubusercontent.com/74617788/216841385-ee8b6f96-2808-429c-b481-f23d0f1c9e86.jpeg)
 
 ##### 201923434
-%3CmxGraphModel%3E%3Croot%3E%3CmxCell%20id%3D%220%22%2F%3E%3CmxCell%20id%3D%221%22%20parent%3D%220%22%2F%3E%3CmxCell%20id%3D%222%22%20value%3D%22Salary%22%20style%3D%22text%3Balign%3Dleft%3BverticalAlign%3Dtop%3BspacingLeft%3D4%3BspacingRight%3D4%3Boverflow%3Dhidden%3Brotatable%3D0%3Bpoints%3D%5B%5B0%2C0.5%5D%2C%5B1%2C0.5%5D%5D%3BportConstraint%3Deastwest%3B%22%20vertex%3D%221%22%20parent%3D%221%22%3E%3CmxGeometry%20x%3D%22320%22%20y%3D%22386%22%20width%3D%22160%22%20height%3D%2226%22%20as%3D%22geometry%22%2F%3E%3C%2FmxCell%3E%3C%2Froot%3E%3C%2FmxGraphModel%3E
+<img width="666" alt="imagen" src="
+![Captura de Pantalla 2023-02-05 a la(s) 8 37 56 p  m](https://user-images.githubusercontent.com/69637527/216863206-89ed9953-9800-4268-966a-0ab32a4b7e7a.png)">
 
 ## Semana 3
 
