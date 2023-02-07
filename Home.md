@@ -71,9 +71,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 
 
-[Link video]()
-
-![]()
+![Link video - Diseño UML](https://youtu.be/7gNQ7sZABf4)
 
 ## Semana 3
 
