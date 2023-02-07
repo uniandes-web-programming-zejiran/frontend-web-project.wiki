@@ -67,7 +67,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ##### Glosario UML
 
-<img width="358" alt="Glosario UML" src="https://user-images.githubusercontent.com/69485845/217229024-a634ff1b-bca0-4769-9d5e-920976040b03.png">
+<img width="500" alt="Glosario UML" src="https://user-images.githubusercontent.com/69485845/217229024-a634ff1b-bca0-4769-9d5e-920976040b03.png">
 
 
 
