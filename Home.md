@@ -65,6 +65,142 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 <img width="500" alt="UML Consolidado" src="https://user-images.githubusercontent.com/69485845/217225114-20dcad6d-0aa2-4f03-acc0-21a722737f3c.png">
 
+<html xmlns:v="urn:schemas-microsoft-com:vml"
+xmlns:o="urn:schemas-microsoft-com:office:office"
+xmlns:x="urn:schemas-microsoft-com:office:excel"
+xmlns="http://www.w3.org/TR/REC-html40">
+
+<head>
+
+<meta name=ProgId content=Excel.Sheet>
+<meta name=Generator content="Microsoft Excel 15">
+<link id=Main-File rel=Main-File
+href="file:///C:/Users/punta/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
+<link rel=File-List
+href="file:///C:/Users/punta/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<style>
+<!--table
+	{mso-displayed-decimal-separator:"\.";
+	mso-displayed-thousand-separator:"\,";}
+@page
+	{margin:.75in .7in .75in .7in;
+	mso-header-margin:.3in;
+	mso-footer-margin:.3in;}
+tr
+	{mso-height-source:auto;}
+col
+	{mso-width-source:auto;}
+br
+	{mso-data-placement:same-cell;}
+td
+	{padding-top:1px;
+	padding-right:1px;
+	padding-left:1px;
+	mso-ignore:padding;
+	color:black;
+	font-size:11.0pt;
+	font-weight:400;
+	font-style:normal;
+	text-decoration:none;
+	font-family:Calibri, sans-serif;
+	mso-font-charset:0;
+	mso-number-format:General;
+	text-align:general;
+	vertical-align:bottom;
+	border:none;
+	mso-background-source:auto;
+	mso-pattern:auto;
+	mso-protection:locked visible;
+	white-space:nowrap;
+	mso-rotate:0;}
+.xl63
+	{font-weight:700;
+	text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	background:#FFD966;
+	mso-pattern:black none;}
+.xl64
+	{text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+.xl65
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+.xl66
+	{text-align:center;
+	vertical-align:middle;
+	border-top:.5pt solid windowtext;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;}
+.xl67
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;}
+.xl68
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:.5pt solid windowtext;
+	border-left:.5pt solid windowtext;}
+.xl69
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;}
+.xl70
+	{text-align:center;
+	vertical-align:middle;
+	border:.5pt solid windowtext;
+	white-space:normal;}
+.xl71
+	{text-align:center;
+	vertical-align:middle;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	white-space:normal;}
+-->
+</style>
+</head>
+
+<body link="#0563C1" vlink="#954F72">
+
+
+
+Elemento | Descripcion | Asociaciones
+-- | -- | --
+1. Usuario | Este es el usuario de la aplicación, puede   visualizar productos, pedirlos y pagarlos en la aplicación. | 1.   pedidos: Son los pedidos hechos por el usuario. Este puede tener varios   pedidos.
+2. carrito: Es el carrito actual que tiene el   usuario. En un momento dado, el usuario solo puede tener un carrito activo.
+2. Negocio | Un   negocio puede publicar productos que vende en la aplicación para que los   usuarios puedan verlos y ordenarlos. | 1.   productos: Son los productos que publica el negocio en la aplicación.
+3. Pedido | Un pedido es hecho por un cliente y tiene id,   fecha y un monto a pagar. | 1.   usuario: Es el usuario que realiza el pedido.
+2. productos: Son los productos que desea   comprar el usuario.
+3. pago: Es el pago que realiza el usuario de   los productos que desea.
+4. Producto | Un producto es publicado en la aplicación por un   negocio y puede ser visualizado por los usuarios. | 1.   pedidos: Son los pedidos que se han hecho de ese producto.
+2. negocio: Es el negocio que publicó el   producto en la aplicación.
+5. Carrito | Es el carrito actual que tiene un usuario donde   muestra su intención de compra. Este tiene un monto total y una fecha de   creacion. | 1.   usuario: Es el usuario que está mostrando su intención de compra de algunos   productos.
+2. productos: Son los productos que desea   comprar el usuario.
+6. Pago | Es   el pago de un pedido de productos hecho por el usuario. Este tiene id, un   monto a pagar y un boolean que determina si ya fue pagado. | 1.   pedido: Es el pedido que esta siendo pagado por el usuario.
+
+
+
+</body>
+
+</html>
 
 
 [Link video]()
