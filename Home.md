@@ -65,6 +65,8 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 <img width="500" alt="UML Consolidado" src="https://user-images.githubusercontent.com/69485845/217225114-20dcad6d-0aa2-4f03-acc0-21a722737f3c.png">
 
+##### Glosario UML
+
 <img width="358" alt="Glosario UML" src="https://user-images.githubusercontent.com/69485845/217229024-a634ff1b-bca0-4769-9d5e-920976040b03.png">
 
 
