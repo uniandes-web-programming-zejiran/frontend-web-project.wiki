@@ -75,6 +75,15 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 ## Semana 3
 
+Asignación entidades y asociaciones:
+
+| Apellido | Nombre  | Entidades      | Asociaciones   |
+|----------|---------|----------------|----------------|
+| Alegría  | Juan    | Review, Evento | Evento-Negocio, Review-Usuario, Review-Producto |
+| Sánchez  | Cristian|                |                                                 |
+| Molina   | Andres  |                |                                                 |
+| Falla    | Camilo  |                |                                                 |
+
 ## Semana 4
 
 ## Semana 5
