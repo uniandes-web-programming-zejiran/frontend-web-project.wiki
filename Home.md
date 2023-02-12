@@ -81,7 +81,7 @@ Asignación entidades y asociaciones:
 |----------|---------|----------------|----------------|
 | Alegría  | Juan    | Review, Evento | Evento-Negocio, Review-Usuario, Review-Producto |
 | Sánchez  | Cristian|Usuario, Carrito| Usuario-Review, Usuario-Carrito, Usuario-Pedido, Carrito-Producto |
-| Molina   | Andres  |                |                                                 |
+| Molina   | Andres  |Pedido, Pago    |                                                 |
 | Falla    | Camilo  |                |                                                 |
 
 ## Semana 4
