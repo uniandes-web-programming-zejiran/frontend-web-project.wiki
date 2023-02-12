@@ -80,7 +80,7 @@ Asignación entidades y asociaciones:
 | Apellido | Nombre  | Entidades      | Asociaciones   |
 |----------|---------|----------------|----------------|
 | Alegría  | Juan    | Review, Evento | Evento-Negocio, Review-Usuario, Review-Producto |
-| Sánchez  | Cristian|                |                                                 |
+| Sánchez  | Cristian|Usuario, Carrito| Usuario-Review, Usuario-Carrito, Usuario-pedido, Carrito-producto |
 | Molina   | Andres  |                |                                                 |
 | Falla    | Camilo  |                |                                                 |
 
