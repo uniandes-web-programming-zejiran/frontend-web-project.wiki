@@ -77,12 +77,12 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 
 Asignación entidades y asociaciones:
 
-| Apellido | Nombre  | Entidades      | Asociaciones   |
-|----------|---------|----------------|----------------|
-| Alegría  | Juan    | Review, Evento | Evento-Negocio, Review-Usuario, Review-Producto |
-| Sánchez  | Cristian|Usuario, Carrito| Usuario-Review, Usuario-Carrito, Usuario-Pedido, Carrito-Producto |
-| Molina   | Andres  |Pedido, Pago    | Pedido-Pago, Pedido-Producto, Pedido Usuario    |
-| Falla    | Camilo  |                |                                                 |
+| Apellido | Nombre  | Entidades       | Asociaciones   |
+|----------|---------|-----------------|----------------|
+| Alegría  | Juan    | Review, Evento  | Review-Usuario, Review-Producto                   |
+| Sánchez  | Cristian|Usuario, Carrito | Usuario-Carrito, Usuario-Pedido, Carrito-Producto |
+| Molina   | Andres  |Pedido, Pago     | Pedido-Pago, Pedido-Producto                      |
+| Falla    | Camilo  |Negocio, Producto| Negocio-Producto, Negocio-Evento                  |
 
 ## Semana 4
 
