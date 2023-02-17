@@ -86,6 +86,10 @@ Asignación entidades y asociaciones:
 
 ## Semana 4
 
+Documentación del diseño del API:
+
+
+
 ## Semana 5
 
 ## Semana 6
