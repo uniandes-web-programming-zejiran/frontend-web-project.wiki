@@ -88,7 +88,7 @@ Asignación entidades y asociaciones:
 
 Documentación del diseño del API:
 
-
+[Documentación API](https://crimson-sunset-396987.postman.co/workspace/Team-Workspace~fb73a6c4-64b2-4440-897e-728536b0755b/api/399343db-22df-4ef7-ab84-dbe603377b68)
 
 ## Semana 5
 
