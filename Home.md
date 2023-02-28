@@ -92,6 +92,8 @@ Podrá visualizar las documentaciones de todas las colecciones en el siguiente e
 
 ## Semana 5
 
+Se implementó la persistencia en todas las entidades del proyecto. Se decidió eliminar la clase Carrito ya que cumplía una función muy similar a la clase Pedido.
+
 ## Semana 6
 
 ## Semana 7
