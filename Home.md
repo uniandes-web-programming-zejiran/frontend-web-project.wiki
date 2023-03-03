@@ -62,8 +62,7 @@ En esta wiki se deberán referenciar las evidencias del trabajo semanal del equi
 <img width="555" alt="imagen" src="https://user-images.githubusercontent.com/69637527/216863206-89ed9953-9800-4268-966a-0ab32a4b7e7a.png">
 
 ### UML Consolidado:
-
-<img width="433" alt="UML Consolidado" src="https://user-images.githubusercontent.com/69485845/219698126-37d49386-4573-471f-addd-62d3308fd28c.png">
+![UML - WEB](https://user-images.githubusercontent.com/74617788/222629471-870e1a7a-9cf2-491e-afb3-a95b1020fb5b.png)
 
 ##### Glosario UML
 
@@ -80,8 +79,8 @@ Asignación entidades y asociaciones:
 | Apellido | Nombre  | Entidades       | Asociaciones   |
 |----------|---------|-----------------|----------------|
 | Alegría  | Juan    | Review, Evento  | Review-Usuario, Review-Producto                   |
-| Sánchez  | Cristian|Usuario, Carrito | Usuario-Carrito, Carrito-Producto                 |
-| Molina   | Andres  |Pedido, Pago     | Pedido-Pago, Pedido-Producto, Usuario-Pedido      |
+| Sánchez  | Cristian|Usuario, Publicacion | Usuario-Publicacion, Usuario-Pedido                   |
+| Molina   | Andres  |Pedido, Pago     | Pedido-Pago, Pedido-Producto,     |
 | Falla    | Camilo  |Negocio, Producto| Negocio-Producto, Negocio-Evento                  |
 
 ## Semana 4
