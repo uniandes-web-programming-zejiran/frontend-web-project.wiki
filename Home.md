@@ -95,6 +95,8 @@ Se implementó la persistencia en todas las entidades del proyecto. Se decidió 
 
 ## Semana 6
 
+Se implementó la lógica y las pruebas unitarias de la lógica.
+
 ## Semana 7
 
 ## Semana 8
