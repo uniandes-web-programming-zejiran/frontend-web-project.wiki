@@ -99,6 +99,8 @@ Se implementó la lógica y las pruebas unitarias de la lógica.
 
 ## Semana 7
 
+Esta semana se implementaron los controladores y pruebas del API en el repositorio.
+
 ## Semana 8
 
 ### Retrospectiva Sprint 2 - Individual
