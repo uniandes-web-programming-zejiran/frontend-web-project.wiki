@@ -100,9 +100,11 @@ Se implementó la lógica y las pruebas unitarias de la lógica.
 ## Semana 7
 
 ## Semana 8
+
 ### Retrospectiva Sprint 2 - Individual
 
-**ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
+- **ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
+- **j.alegria - 202011282:** [RetrospectivaDAKIIndividual_202011282.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11044209/RetrospectivaDAKIIndividual_202011282.docx)
 
 ## Semana 9
 
