@@ -103,6 +103,8 @@ Esta semana se implementaron los controladores y pruebas del API en el repositor
 
 ## Semana 8
 
+Esta semana hicimos una reunión en equipo para hacer pair programming e implementar juntos la seguridad de los endpoints.
+
 ### Retrospectiva Sprint 2 - Individual
 
 - **ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual_202022112](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
