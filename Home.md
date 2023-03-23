@@ -105,8 +105,10 @@ Esta semana se implementaron los controladores y pruebas del API en el repositor
 
 ### Retrospectiva Sprint 2 - Individual
 
-- **ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
-- **j.alegria - 202011282:** [RetrospectivaDAKIIndividual_202011282.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11044209/RetrospectivaDAKIIndividual_202011282.docx)
+- **ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual_202022112](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
+- **j.alegria - 202011282:** [RetrospectivaDAKIIndividual_202011282](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11044209/RetrospectivaDAKIIndividual_202011282.docx)
+- **c.falla - 201821059:** [RetrospectivaDAKIIndividual_201821059](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11045959/RetrospectivaDAKIIndividual_201821059.docx)
+
 
 ## Semana 9
 
