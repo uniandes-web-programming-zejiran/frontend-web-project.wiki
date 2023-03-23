@@ -110,7 +110,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 - **ca.sanchezo1 - 202022112:** [RetrospectivaDAKIIndividual_202022112](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11035736/RetrospectivaDAKIIndividual.docx)
 - **j.alegria - 202011282:** [RetrospectivaDAKIIndividual_202011282](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11044209/RetrospectivaDAKIIndividual_202011282.docx)
 - **c.falla - 201821059:** [RetrospectivaDAKIIndividual_201821059](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11045959/RetrospectivaDAKIIndividual_201821059.docx)
-- **a.molinam - 201923434:** [RetrospectivaDAKI_a.molinam.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back)
+- **a.molinam - 201923434:**[RetrospectivaDAKI_amolinam.docx](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11046387/RetrospectivaDAKI_amolinam.docx)
 ### Retrospectiva Sprint 2 - Grupal
 
 - **Retrospectiva Grupal:** [RetrospectivaDAKI_Grupal](https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/files/11045991/RetrospectivaDAKI_Grupal.docx)
