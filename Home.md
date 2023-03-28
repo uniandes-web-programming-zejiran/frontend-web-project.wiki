@@ -117,6 +117,17 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 ## Semana 9
 
+### Individual - Prototipo de la página principal de la aplicación
+
+- [Prototipo Figma 201821059]()
+- [Prototipo Figma 202011282]()
+- [Prototipo Figma 202022112]()
+- [Prototipo Figma 201923434]()
+
+### Propuesta de prototipo de la página principal de la aplicación consolidada
+
+- [Prototipo Figma consolidado]()
+
 ## Semana 10
 
 ## Semana 11
