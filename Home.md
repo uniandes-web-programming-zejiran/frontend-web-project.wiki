@@ -117,6 +117,38 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 ## Semana 9
 
+### Lanzamiento ciclo 2
+
+#### Información del equipo
+
+****Líder del equipo:**** @zejiran
+
+| Apellido | Nombre  | Usuario Uniandes | Usuario GitHub |
+|----------|---------|------------------|----------------|
+| Alegría  | Juan    | j.alegria        | zejiran        |
+| Sánchez  | Cristian| ca.sanchezo1     | Panis26        |
+| Molina   | Andres  | a.molinam        | amolinam8      |
+| Falla    | Camilo  | c.falla          | CamiloFallaM   |
+
+#### Reglas del equipo:
+
+- Comunicación efectiva: Mantener un flujo constante de comunicación entre los miembros del equipo para mejorar la colaboración y la eficiencia. Métrica: tiempo de resolución de conflictos.
+
+- Responsabilidad colectiva: Cada miembro del equipo es responsable no solo de su propio trabajo sino también del éxito del proyecto en su conjunto. Métrica: tiempo de entrega y calidad del trabajo.
+
+- Adaptabilidad: Aceptar cambios en los requisitos y enfoques y ser capaces de trabajar en un entorno incierto. Métrica: tiempo de respuesta a cambios.
+
+- Enfoque en la usabilidad: Centrarse en las necesidades y expectativas del usuario final para asegurar la entrega de un producto de alta calidad. Métrica: satisfacción del usuario.
+
+- Trabajo en equipo: Fomentar la colaboración y el apoyo mutuo para alcanzar los objetivos comunes. Métrica: tiempo de resolución de problemas y número de reuniones.
+
+- Mejora continua: Buscar constantemente la mejora y la eficiencia en el proceso de desarrollo. Métrica: tiempo de entrega y eficiencia en el desarrollo.
+
+- Transparencia: Compartir información y decisiones importantes con todos los miembros del equipo para fomentar la confianza y la colaboración. Métrica: nivel de confianza en el equipo y participación en la toma de decisiones.
+
+- Innovación: Fomentar la creatividad y la experimentación para encontrar soluciones innovadoras y mejorar la calidad del producto. Métrica: número de nuevas ideas y características implementadas.
+
+
 ### Individual - Prototipo de la página principal de la aplicación
 
 - [Prototipo Figma 201821059]()
