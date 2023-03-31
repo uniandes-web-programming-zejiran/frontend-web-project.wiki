@@ -158,7 +158,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 ### Propuesta de prototipo de la página principal de la aplicación consolidada
 
-- [Prototipo Figma consolidado]()
+- [Prototipo Figma consolidado](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1)
 
 ## Semana 10
 
