@@ -153,7 +153,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 - [Prototipo Figma 201821059]()
 - [Prototipo Figma 202011282](https://www.figma.com/file/2J8BXWYoztdxACXiMg1I4L/Prototipo-Ecoweb-202011282?node-id=0%3A1&t=ZQ2xmOs1PzAioH53-1)
-- [Prototipo Figma 202022112]()
+- [Prototipo Figma 202022112](https://www.figma.com/file/YiPc9SMuJnxOTbGLZTmwe1/Figma-para-Frontends?node-id=0-1&t=sK0s1Nlclx79SMpu-0)
 - [Prototipo Figma 201923434]()
 
 ### Propuesta de prototipo de la página principal de la aplicación consolidada
