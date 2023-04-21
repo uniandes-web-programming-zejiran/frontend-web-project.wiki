@@ -199,9 +199,27 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 | Elemento                | Descripción |
 |-------------------------|-------------|
-| HU03                    |             |
+| HU03                    |Como usuario de EcoWeb, quiero poder pagar por un pedido que he realizado, utilizando diferentes métodos de pago y recibir una notificación de que mi pago ha sido efectuado con éxito. Debe haber una página de pago que incluya opciones para seleccionar el método de pago preferido y un botón para confirmar el pago.|
+| Criterios de aceptación |La página de pago debe mostrar múltiples opciones de métodos de pago, como tarjetas de crédito, débito, PayPal, entre otros; Debe haber un botón para confirmar el pago; Al confirmar el pago, se debe mostrar una notificación de éxito al usuario; Si el pago falla, se debe informar al usuario y ofrecer la posibilidad de intentar nuevamente o cambiar de método de pago; Los datos del pago deben ser almacenados de manera segura y cumplir con las regulaciones de privacidad.|
+| Prototipo               |             |
+
+#### Detalle HU04
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU04                    |Como usuario de EcoWeb, quiero poder ver los detalles de un producto específico, incluyendo nombre, descripción, precio y reseñas, para poder decidir si quiero añadirlo a mi pedido. Debe haber una página de detalles del producto con la información relevante y un botón para añadir el producto al pedido.|
+| Criterios de aceptación |La página de detalles del producto debe mostrar información precisa sobre el producto, incluyendo el nombre, la descripción, el precio y las reseñas; Los usuarios deben poder añadir el producto a su pedido directamente desde la página de detalles del producto; Al añadir el producto al pedido, se debe mostrar una notificación de éxito al usuario; Si el producto no está disponible, se debe informar al usuario y no permitir añadirlo al pedido.|
+| Prototipo               |             |
+
+
+#### Detalle HU05
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU05                    |             |
 | Criterios de aceptación |             |
 | Prototipo               |             |
+
 
 ### Revisión de historias de usuario
 
