@@ -166,8 +166,8 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 | ID   | Nombre | Resumen | Detalla | Revisa       |
 |------|--------|---------|---------|--------------|
-| HU01 | Escribir una reseña de un producto o servicio. | Como usuario de ecoweb, quiero poder escribir una reseña de un producto o servicio que haya utilizado, para compartir mi experiencia con otros usuarios y ayudarles a tomar una decisión de compra más informada. Debe haber un formulario de reseña con campos obligatorios, como la calificación del producto/servicio y un espacio para escribir comentarios. También debe haber una opción para adjuntar fotos o videos que respalden la reseña. Una vez que se envía la reseña, debe ser moderada antes de ser publicada para garantizar que cumple con las pautas de la comunidad. | zejiran | Panis26      |
-| HU02 | Ver detalles de un evento. | Como usuario de ecoweb, quiero poder ver los detalles de un evento para decidir si quiero asistir o no. Debe haber una página de detalles de eventos que muestre información como el nombre, la descripción, la fecha, la hora, la ubicación y el costo del evento. También debe haber una sección para ver los comentarios y calificaciones de otros usuarios que han asistido al evento anteriormente. Se debe poder reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | CamiloFallaM |
+| HU01 | Escribir una reseña de un producto o servicio. | Los usuarios deben poder compartir su experiencia de uso de un producto o servicio en la plataforma, agregando comentarios, una calificación y adjuntando fotos o videos. La reseña debe ser moderada antes de ser publicada. | zejiran | Panis26      |
+| HU02 | Ver detalles de un evento. | Los usuarios deben poder ver información detallada sobre un evento, como la fecha, la hora, la ubicación, el costo, la descripción y las opiniones de otros usuarios que han asistido anteriormente. Además, deben tener la opción de reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | CamiloFallaM |
 | HU03 |        |         |         |              |
 | HU04 |        |         |         |              |
 | HU05 |        |         |         |              |
@@ -178,6 +178,32 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | HU10 |        |         |         |              |
 
 ### Detalle de historias de usuario
+
+#### Detalle HU01
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU01                    | Como usuario de ecoweb, quiero poder escribir una reseña de un producto o servicio que haya utilizado, para compartir mi experiencia con otros usuarios y ayudarles a tomar una decisión de compra más informada. Debe haber un formulario de reseña con campos obligatorios, como la calificación del producto/servicio y un espacio para escribir comentarios. También debe haber una opción para adjuntar fotos o videos que respalden la reseña. |
+| Criterios de aceptación | El formulario de reseña debe incluir campos obligatorios, como calificación del producto/servicio y espacio para escribir comentarios; Debe haber una opción para adjuntar fotos o videos que respalden la reseña; Al enviar la reseña, se debe mostrar un mensaje de confirmación al usuario; Debe haber un límite en el número de reseñas que un usuario puede enviar por producto/servicio. |
+| Prototipo               |             |
+
+#### Detalle HU02
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU02                    | Como usuario de ecoweb, quiero poder ver los detalles de un evento para decidir si quiero asistir o no. Debe haber una página de detalles de eventos que muestre información como el nombre, la descripción, la fecha, la hora, la ubicación y el costo del evento. También debe haber una sección para ver los comentarios y calificaciones de otros usuarios que han asistido al evento anteriormente. Se debe poder reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. |
+| Criterios de aceptación | La página de detalles del evento debe mostrar información precisa sobre el evento, incluyendo el nombre, la descripción, la fecha, la hora, la ubicación y el costo; La sección de comentarios y calificaciones debe mostrar las reseñas de otros usuarios que han asistido al evento anteriormente, con la opción de ordenarlas por calificación o fecha; Los usuarios deben poder reservar un lugar en el evento desde la página de detalles, y recibir un boleto de confirmación por correo electrónico; Si se agota el espacio disponible para el evento, los usuarios deben ser notificados de que no se pueden reservar más lugares. |
+| Prototipo               |             |
+
+#### Detalle HU03
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU03                    |             |
+| Criterios de aceptación |             |
+| Prototipo               |             |
+
+### Revisión de historias de usuario
 
 
 
