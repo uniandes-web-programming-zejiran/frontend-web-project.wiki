@@ -162,6 +162,25 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 ## Semana 10
 
+### Definición de historias de usuario
+
+| ID   | Nombre | Resumen | Detalla | Revisa       |
+|------|--------|---------|---------|--------------|
+| HU01 | Escribir una reseña de un producto o servicio. | Como usuario de ecoweb, quiero poder escribir una reseña de un producto o servicio que haya utilizado, para compartir mi experiencia con otros usuarios y ayudarles a tomar una decisión de compra más informada. Debe haber un formulario de reseña con campos obligatorios, como la calificación del producto/servicio y un espacio para escribir comentarios. También debe haber una opción para adjuntar fotos o videos que respalden la reseña. Una vez que se envía la reseña, debe ser moderada antes de ser publicada para garantizar que cumple con las pautas de la comunidad. | zejiran | Panis26      |
+| HU02 | Ver detalles de un evento. | Como usuario de ecoweb, quiero poder ver los detalles de un evento para decidir si quiero asistir o no. Debe haber una página de detalles de eventos que muestre información como el nombre, la descripción, la fecha, la hora, la ubicación y el costo del evento. También debe haber una sección para ver los comentarios y calificaciones de otros usuarios que han asistido al evento anteriormente. Se debe poder reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | CamiloFallaM |
+| HU03 |        |         |         |              |
+| HU04 |        |         |         |              |
+| HU05 |        |         |         |              |
+| HU06 |        |         |         |              |
+| HU07 |        |         |         |              |
+| HU08 |        |         |         |              |
+| HU09 |        |         |         |              |
+| HU10 |        |         |         |              |
+
+### Detalle de historias de usuario
+
+
+
 ## Semana 11
 
 ## Semana 12
