@@ -167,9 +167,9 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | ID   | Nombre | Resumen | Detalla | Revisa       |
 |------|--------|---------|---------|--------------|
 | HU01 | Escribir una reseña de un producto o servicio. | Los usuarios deben poder compartir su experiencia de uso de un producto o servicio en la plataforma, agregando comentarios, una calificación y adjuntando fotos o videos. La reseña debe ser moderada antes de ser publicada. | zejiran | Panis26      |
-| HU02 | Ver detalles de un evento. | Los usuarios deben poder ver información detallada sobre un evento, como la fecha, la hora, la ubicación, el costo, la descripción y las opiniones de otros usuarios que han asistido anteriormente. Además, deben tener la opción de reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | CamiloFallaM |
+| HU02 | Ver detalles de un evento. | Los usuarios deben poder ver información detallada sobre un evento, como la fecha, la hora, la ubicación, el costo, la descripción y las opiniones de otros usuarios que han asistido anteriormente. Además, deben tener la opción de reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | Panis26 |
 | HU03 | Poder pagar por un pedido. | Los usuarios deben poder pagar por un pedido que hicieron previamente, deben de tener multiples modalidades de pago y deben de recibir una notificacion de que su pago se ha efectuado con exito.| amolinam08 |              |
-| HU04 | Ver los detalles de un producto. | Los usuarios deben poder ver la informacion detallada de un producto especifico, como el nombre, la descripcion, el precio y las reseñas. Ademas, deben de tener la posibilidad de añadir aquel producto a su pedido.| amolinam08|              |
+| HU04 | Ver los detalles de un producto. | Los usuarios deben poder ver la informacion detallada de un producto especifico, como el nombre, la descripcion, el precio y las reseñas. Ademas, deben de tener la posibilidad de añadir aquel producto a su pedido.| amolinam08| CamiloFallaM |
 | HU05 |        |         |         |              |
 | HU06 |        |         |         |              |
 | HU07 |        |         |         |              |
