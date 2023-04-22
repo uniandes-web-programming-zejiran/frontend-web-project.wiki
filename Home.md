@@ -170,8 +170,8 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | HU02 | Ver detalles de un evento. | Los usuarios deben poder ver información detallada sobre un evento, como la fecha, la hora, la ubicación, el costo, la descripción y las opiniones de otros usuarios que han asistido anteriormente. Además, deben tener la opción de reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. | zejiran | Panis26 |
 | HU03 | Poder pagar por un pedido. | Los usuarios deben poder pagar por un pedido que hicieron previamente, deben de tener multiples modalidades de pago y deben de recibir una notificacion de que su pago se ha efectuado con exito.| amolinam08 |              |
 | HU04 | Ver los detalles de un producto. | Los usuarios deben poder ver la informacion detallada de un producto especifico, como el nombre, la descripcion, el precio y las reseñas. Ademas, deben de tener la posibilidad de añadir aquel producto a su pedido.| amolinam08| CamiloFallaM |
-| HU05 |        |         |         |              |
-| HU06 |        |         |         |              |
+| HU05 | Poder subir y leer ideas de otros uusarios | Como usuario interesado en llevar un estilo de vida más ecológico, quiero tener un espacio dedicado en la aplicación para compartir y conocer ideas de otros usuarios, con el fin de aumentar la eficiencia en la búsqueda de información. | Panis26 | zejiran |
+| HU06 | Modificar la información personal | Como usuario comprador de la aplicación, quiero tener un espacio donde pueda encontrar y actualizar mi información personal en cualquier momento, con el objetivo de tener una opción disponible en caso de necesitarlo. | Panis26 | zejiran |
 | HU07 |        |         |         |              |
 | HU08 |        |         |         |              |
 | HU09 |        |         |         |              |
@@ -216,11 +216,25 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 | Elemento                | Descripción |
 |-------------------------|-------------|
+| HU05                    | Como usuario interesado en compartir mis ideas de una vida más ecológica, quiero poder tener un espacio dedicado a intercambiar ideas y consejos de otros usuarios para poder interactuar y calificar ideas. Esto con el fin de aumentar la eficiencia al momento de buscar opinión facilitando la forma en que se encuentra |
+| Criterios de aceptación | Se debe contar con una sección dedicada a la publicación de ideas. Lo anterior debería poder hacerse de manera rápida y fácil. Además, debe poder clasificarse las publicaciones para poder facilitar la búsqueda. |
+| Prototipo               |             |
+
+#### Detalle HU06
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU05                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
+| Criterios de aceptación | Se debe dedicar una sección para visualizar la información personal y poder modificarla. Se debe poder cambiar la información en cualquier momento. Además de poder eliminar la información opcional en caso de necesitarlo. Este tratamiento de datos deberá realizarse de forma segura. | 
+| Prototipo               |             |
+
+#### Detalle HU07
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
 | HU05                    |             |
 | Criterios de aceptación |             |
 | Prototipo               |             |
-
-
 ### Revisión de historias de usuario
 
 
