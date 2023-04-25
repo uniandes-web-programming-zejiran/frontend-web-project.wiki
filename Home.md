@@ -173,11 +173,9 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | HU03 | Poder pagar por un pedido. | Los usuarios deben poder pagar por un pedido que hicieron previamente, deben de tener multiples modalidades de pago y deben de recibir una notificacion de que su pago se ha efectuado con exito.| amolinam08 |              |
 | HU04 | Ver los detalles de un producto. | Los usuarios deben poder ver la informacion detallada de un producto especifico, como el nombre, la descripcion, el precio y las reseñas. Ademas, deben de tener la posibilidad de añadir aquel producto a su pedido.| amolinam08| CamiloFallaM |
 | HU05 | Poder subir y leer ideas de otros uusarios | Como usuario interesado en llevar un estilo de vida más ecológico, quiero tener un espacio dedicado en la aplicación para compartir y conocer ideas de otros usuarios, con el fin de aumentar la eficiencia en la búsqueda de información. | Panis26 | zejiran |
-| HU06 | Modificar la información personal | Como usuario comprador de la aplicación, quiero tener un espacio donde pueda encontrar y actualizar mi información personal en cualquier momento, con el objetivo de tener una opción disponible en caso de necesitarlo. | Panis26 | zejiran |
-| HU07 |        |         |         |              |
-| HU08 |        |         |         |              |
-| HU09 |        |         |         |              |
-| HU10 |        |         |         |              |
+| HU06 | Modificar la información personal. | Como usuario comprador de la aplicación, quiero tener un espacio donde pueda encontrar y actualizar mi información personal en cualquier momento, con el objetivo de tener una opción disponible en caso de necesitarlo. | Panis26 | zejiran |
+| HU07 | Visualizar la oferta total de productos en venta. | Como usuario comprador de la aplicación, quiero poder visualizar todos los productos que se están vendiendo en la aplicación en tiempo real con el objetivo de agregar el que quiera en el carrito de compras. | CamiloFallaM | amolinam08 |
+| HU08 | Ver detalles de un negocio. | Como usuario comprador de la aplicación, quiero tener la posibilidad de ver la información detallada sobre un negocio, como su nombre completo, descripción y fecha de creación. | CamiloFallaM | amolinam08 |
 
 ### Detalle de historias de usuario
 
