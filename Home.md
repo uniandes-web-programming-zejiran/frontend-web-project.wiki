@@ -224,7 +224,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 | Elemento                | Descripción |
 |-------------------------|-------------|
-| HU05                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
+| HU06                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
 | Criterios de aceptación | Se debe dedicar una sección para visualizar la información personal y poder modificarla. Se debe poder cambiar la información en cualquier momento. Además de poder eliminar la información opcional en caso de necesitarlo. Este tratamiento de datos deberá realizarse de forma segura. | 
 | Prototipo               | [ PrototipoFigma ](https://www.figma.com/file/B171c78JEGEV5OhMBnm2xL/Figma-para-Frontends-(Copy)?node-id=103%3A224&t=HcFz2jcB0dXqhBz5-1) |
 
@@ -232,9 +232,18 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 | Elemento                | Descripción |
 |-------------------------|-------------|
-| HU05                    |             |
-| Criterios de aceptación |             |
+| HU07                    | Como usuario comprador de la aplicación ecoweb, quiero poder visualizar todos los productos que se están vendiendo en la aplicación en tiempo real con el objetivo de agregar el que quiera en el carrito de compras. Debe haber una lista con todos los productos que se tengan para lograr visualizarlos de manera rápida y eficaz.  |
+| Criterios de aceptación | Dado que existen productos en la base de datos, cuando el cliente accede a los productos ofrecidos la aplicación debe mostrar una lista con todos los productos que se están vendiendo en tiempo real. |
 | Prototipo               |             |
+
+#### Detalle HU08
+
+| Elemento                | Descripción |
+|-------------------------|-------------|
+| HU08                    | Como usuario comprador de la aplicación ecoweb, quiero tener la posibilidad de ver la información detallada sobre un negocio, como su nombre completo, descripción y fecha de creación para así conocer de mejor manera su propuesta de valor y su factor diferencial.  |
+| Criterios de aceptación | Dado que el negocio está ofreciendo productos o servicios, cuando el cliente accede a al detalle del negocio la aplicación debe mostrar la información detallada del mismo como su nombre, descripción y fecha de creación. |
+| Prototipo               |             |
+
 ### Revisión de historias de usuario
 
 
