@@ -241,7 +241,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | Elemento                | Descripción |
 |-------------------------|-------------|
 | HU08                    | Como usuario comprador de la aplicación ecoweb, quiero tener la posibilidad de ver la información detallada sobre un negocio, como su nombre completo, descripción y fecha de creación para así conocer de mejor manera su propuesta de valor y su factor diferencial.  |
-| Criterios de aceptación | Dado que el negocio está ofreciendo productos o servicios, cuando el cliente accede a al detalle del negocio la aplicación debe mostrar la información detallada del mismo como su nombre, descripción y fecha de creación. |
+| Criterios de aceptación | Dado que el negocio está ofreciendo productos o servicios, cuando el cliente accede al detalle del negocio la aplicación debe mostrar la información detallada del mismo como su nombre, descripción y fecha de creación. También se debe poder visualizar el tipo del negocio, y su ubicación en la ciudad.  |
 | Prototipo               |             |
 
 ### Revisión de historias de usuario
