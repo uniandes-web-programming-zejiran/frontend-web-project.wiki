@@ -226,7 +226,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU05                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
 | Criterios de aceptación | Se debe dedicar una sección para visualizar la información personal y poder modificarla. Se debe poder cambiar la información en cualquier momento. Además de poder eliminar la información opcional en caso de necesitarlo. Este tratamiento de datos deberá realizarse de forma segura. | 
-| Prototipo               |             |
+| Prototipo               | [ PrototipoFigma ](https://www.figma.com/file/B171c78JEGEV5OhMBnm2xL/Figma-para-Frontends-(Copy)?node-id=103%3A224&t=HcFz2jcB0dXqhBz5-1) |
 
 #### Detalle HU07
 
