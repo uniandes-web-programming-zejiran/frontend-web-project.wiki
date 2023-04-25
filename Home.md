@@ -160,6 +160,8 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 
 - [Prototipo Figma consolidado](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1)
 
+<img width="436" alt="Screenshot 2023-04-25 at 9 21 28 AM" src="https://user-images.githubusercontent.com/30379522/234307995-2635260e-bcaa-45ef-9dd6-6247cfcee046.png">
+
 ## Semana 10
 
 ### Definición de historias de usuario
