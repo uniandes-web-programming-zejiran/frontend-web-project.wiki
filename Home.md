@@ -244,9 +244,11 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | Criterios de aceptación | Dado que el negocio está ofreciendo productos o servicios, cuando el cliente accede al detalle del negocio la aplicación debe mostrar la información detallada del mismo como su nombre, descripción y fecha de creación. También se debe poder visualizar el tipo del negocio, y su ubicación en la ciudad.  |
 | Prototipo               |             |
 
+
+
 ### Revisión de historias de usuario
 
-### Revisión HU03: Poder pagar por un pedido.
+#### Revisión HU03: Poder pagar por un pedido.
 
 | Criterio                | Revisión |
 |-------------------------|-------------|
@@ -257,7 +259,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 | Pequeña | Cumple. La historia tiene un tamaño adecuado para el sprint y el trabajo propuesto. |
 | Testeable | Cumple. La historia es completamente testeable dado que los clientes llevarán a cabo pagos en la aplicación. |
 
-### Revisión HU04: Ver los detalles de un producto.
+#### Revisión HU04: Ver los detalles de un producto.
 
 | Criterio                | Revisión |
 |-------------------------|-------------|
