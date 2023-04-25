@@ -234,7 +234,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU07                    | Como usuario comprador de la aplicación ecoweb, quiero poder visualizar todos los productos que se están vendiendo en la aplicación en tiempo real con el objetivo de agregar el que quiera en el carrito de compras. Debe haber una lista con todos los productos que se tengan para lograr visualizarlos de manera rápida y eficaz.  |
 | Criterios de aceptación | Dado que existen productos en la base de datos, cuando el cliente accede a los productos ofrecidos la aplicación debe mostrar una lista con todos los productos que se están vendiendo en tiempo real. |
-| Prototipo               | [ PrototipoFigma ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1) |
+| Prototipo               | [ Prototipo Figma ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1) |
 
 #### Detalle HU08
 
@@ -242,7 +242,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU08                    | Como usuario comprador de la aplicación ecoweb, quiero tener la posibilidad de ver la información detallada sobre un negocio, como su nombre completo, descripción y fecha de creación para así conocer de mejor manera su propuesta de valor y su factor diferencial.  |
 | Criterios de aceptación | Dado que el negocio está ofreciendo productos o servicios, cuando el cliente accede al detalle del negocio la aplicación debe mostrar la información detallada del mismo como su nombre, descripción y fecha de creación. También se debe poder visualizar el tipo del negocio, y su ubicación en la ciudad.  |
-| Prototipo               | [ PrototipoFigma ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1) |
+| Prototipo               | [ Prototipo Figma ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1) |
 
 
 
