@@ -388,8 +388,16 @@ Prototipo: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/
 |  |  | 4.1.3 Mensajes de estado | Cumple |
 
 
-
 ## Semana 12
+
+### Localización de prototipos
+
+#### HU07: Ver los detalles de un negocio.
+Prototipo localizado: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+
+#### HU08: Ver los detalles de un negocio.
+Prototipo localizado: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+
 
 ## Semana 13
 
