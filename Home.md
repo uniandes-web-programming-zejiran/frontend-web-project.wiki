@@ -390,7 +390,7 @@ Prototipo: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/
 
 ## Semana 12
 
-### Localización de prototipos
+### Localización de Prototipos
 
 #### HU07: Visualizar la oferta total de productos en venta.
 Prototipo localizado: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
