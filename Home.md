@@ -218,7 +218,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU05                    | Como usuario interesado en compartir mis ideas de una vida más ecológica, quiero poder tener un espacio dedicado a intercambiar ideas y consejos de otros usuarios para poder interactuar y calificar ideas. Esto con el fin de aumentar la eficiencia al momento de buscar opinión facilitando la forma en que se encuentra |
 | Criterios de aceptación | Se debe contar con una sección dedicada a la publicación de ideas. Lo anterior debería poder hacerse de manera rápida y fácil. Además, debe poder clasificarse las publicaciones para poder facilitar la búsqueda. |
-| Prototipo               |             |
+| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/234989656-7a2e6ead-3a20-4689-aea8-0a47d1eab13f.png) |
 
 #### Detalle HU06
 
