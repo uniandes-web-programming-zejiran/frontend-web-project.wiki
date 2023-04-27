@@ -218,7 +218,8 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU05                    | Como usuario interesado en compartir mis ideas de una vida más ecológica, quiero poder tener un espacio dedicado a intercambiar ideas y consejos de otros usuarios para poder interactuar y calificar ideas. Esto con el fin de aumentar la eficiencia al momento de buscar opinión facilitando la forma en que se encuentra |
 | Criterios de aceptación | Se debe contar con una sección dedicada a la publicación de ideas. Lo anterior debería poder hacerse de manera rápida y fácil. Además, debe poder clasificarse las publicaciones para poder facilitar la búsqueda. |
-| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/234989656-7a2e6ead-3a20-4689-aea8-0a47d1eab13f.png) |
+| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/234989656-7a2e6ead-3a20-4689-aea8-0a47d1eab13f.png) 
+[PrototiposFigma](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1)|
 
 #### Detalle HU06
 
@@ -226,7 +227,9 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 |-------------------------|-------------|
 | HU06                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
 | Criterios de aceptación | Se debe dedicar una sección para visualizar la información personal y poder modificarla. Se debe poder cambiar la información en cualquier momento. Además de poder eliminar la información opcional en caso de necesitarlo. Este tratamiento de datos deberá realizarse de forma segura. | 
-| Prototipo               | [ PrototipoFigma ](https://www.figma.com/file/B171c78JEGEV5OhMBnm2xL/Figma-para-Frontends-(Copy)?node-id=103%3A224&t=HcFz2jcB0dXqhBz5-1) |
+| Prototipo               | 
+![image](https://user-images.githubusercontent.com/74617788/234989823-de39da35-faf1-46aa-9d46-06796736b19b.png)
+[PrototiposFigma](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1) |
 
 #### Detalle HU07
 
