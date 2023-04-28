@@ -171,7 +171,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 - [Revisión H01-02](revisar_historia_usaurio12)
 - [Revisión H03-04](revisar_historia_usaurio34)
 - [Revisión H05-06](revisar_historia_usaurio56)
-- [Revisión H06-08](revisar_historia_usaurio78)
+- [Revisión H07-08](revisar_historia_usaurio78)
 - [Revisión H09-10](revisar_historia_usaurio910)
 
 #### Revisión HU03: Poder pagar por un pedido.
