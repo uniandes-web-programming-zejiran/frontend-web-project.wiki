@@ -168,7 +168,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 - [Definición historias de usuario](definir_historias_usuario)
 
 ### Revisión de historias de usuario
-- [Revisión H01-02](revisar_historia_usuario12)
+- [Revisión H01-02](revisar_historia_usaurio12)
 - [Revisión H03-04](revisar_historia_usaurio34)
 - [Revisión H05-06](revisar_historia_usaurio56)
 - [Revisión H07-08](revisar_historia_usaurio78)
@@ -178,7 +178,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ## Semana 11
 
 ### Incorporar Accesibilidad y Verificar Criterios
-- [Revisión Accesibilidad H01-02](revisar_historia_usaurio12_acc)
+- [Revisión Accesibilidad H01-02](revisar_historia_usuario12_acc)
 - [Revisión Accesibilidad H03-04](revisar_historia_usaurio34_acc)
 - [Revisión Accesibilidad H05-06](revisar_historia_usaurio56_acc)
 - [Revisión Accesibilidad H07-08](revisar_historia_usaurio78_acc)
