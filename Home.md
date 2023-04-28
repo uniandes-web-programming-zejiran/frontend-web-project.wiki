@@ -187,6 +187,8 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ## Semana 12
 
 ### Localización de Prototipos
+#### HU05-06: 
+Prototipo localizado: [Prototipo H05-06](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?type=design&node-id=0-1&t=Z9zlBgiQlwrT8Ebx-0)
 
 #### HU07: Visualizar la oferta total de productos en venta.
 Prototipo localizado: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
