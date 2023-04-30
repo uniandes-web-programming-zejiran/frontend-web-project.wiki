@@ -172,7 +172,6 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 - [Revisión H03-04](revisar_historia_usaurio34)
 - [Revisión H05-06](revisar_historia_usaurio56)
 - [Revisión H07-08](revisar_historia_usaurio78)
-- [Revisión H09-10](revisar_historia_usaurio910)
 
 
 ## Semana 11
@@ -182,7 +181,6 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 - [Revisión Accesibilidad H03-04](revisar_historia_usaurio34_acc)
 - [Revisión Accesibilidad H05-06](revisar_historia_usaurio56_acc)
 - [Revisión Accesibilidad H07-08](revisar_historia_usaurio78_acc)
-- [Revisión Accesibilidad H09-10](revisar_historia_usaurio910_acc)
 
 ## Semana 12
 
