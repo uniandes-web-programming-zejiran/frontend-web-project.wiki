@@ -165,7 +165,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ## Semana 10
 
 ### Definición de historias de usuario
-- [Definición historias de usuario](definir_historias_usuario)
+- [Definición de historias de usuario](definir_historias_usuario)
 
 ### Revisión de historias de usuario
 - [Revisión H01-02](revisar_historia_usaurio12)
@@ -187,7 +187,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ## Semana 12
 
 ### Localización de Prototipos
-#### HU05-06: 
+#### HU05-06: Poder subir y leer ideas de otros usuarios - Modificar la información personal.
 Prototipo localizado: [Prototipo H05-06](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?type=design&node-id=0-1&t=Z9zlBgiQlwrT8Ebx-0)
 
 #### HU07: Visualizar la oferta total de productos en venta.
