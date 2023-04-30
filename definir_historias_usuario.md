@@ -50,7 +50,7 @@
 |-------------------------|-------------|
 | HU05                    | Como usuario interesado en compartir mis ideas de una vida más ecológica, quiero poder tener un espacio dedicado a intercambiar ideas y consejos de otros usuarios para poder interactuar y calificar ideas. Esto con el fin de aumentar la eficiencia al momento de buscar opinión facilitando la forma en que se encuentra |
 | Criterios de aceptación | Se debe contar con una sección dedicada a la publicación de ideas. Lo anterior debería poder hacerse de manera rápida y fácil. Además, debe poder clasificarse las publicaciones para poder facilitar la búsqueda. |
-| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/234989656-7a2e6ead-3a20-4689-aea8-0a47d1eab13f.png)|
+| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/235375777-df61ed25-56dc-43b8-94b1-5f2fa5b5d477.png)|
 | Enlace Figma | [PrototiposFigma](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1) |
 
 #### Detalle HU06
@@ -59,7 +59,7 @@
 |-------------------------|-------------|
 | HU06                    | Como usuario comprador de la aplicación, quisiera poder encontrar un espacio donde se tengan acceso a información personal y pueda actualizarla fácilmente en cualquier momento. Lo anterior, con el objetivo de tener una opción disponible en caso de necesitarlo y más si se tiene en cuenta la información de pago |
 | Criterios de aceptación | Se debe dedicar una sección para visualizar la información personal y poder modificarla. Se debe poder cambiar la información en cualquier momento. Además de poder eliminar la información opcional en caso de necesitarlo. Este tratamiento de datos deberá realizarse de forma segura. | 
-| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/234989823-de39da35-faf1-46aa-9d46-06796736b19b.png)|
+| Prototipo               | ![image](https://user-images.githubusercontent.com/74617788/235375756-4919ff51-ef4d-4fbe-af0c-5a1750b951c4.png) |
 | Enlace Figma | [PrototiposFigma](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0%3A1&t=9AJ52uo5fRQxQtdL-1) |
 
 #### Detalle HU07
