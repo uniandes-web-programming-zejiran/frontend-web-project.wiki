@@ -1,5 +1,5 @@
-#### Revisión HU0X: NOMBRE HU.
-Prototipo: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+#### Revisión HU01: Escribir una reseña de un producto o servicio.
+Prototipo: [ Prototipo HU01](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=210-215&t=1MZOAkKcLds2Lkkj-0)
 
 | Criterio                | Categoría | Guía | Observación |
 |-------------------------|-------------|---------------|----------------|
@@ -54,8 +54,8 @@ Prototipo: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/
 |  |  | 4.1.2 Nombre, rol, valor | Cumple |
 |  |  | 4.1.3 Mensajes de estado | Cumple |
 
-#### Revisión HU0X: NOMBRE HU.
-Prototipo: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+#### Revisión HU02: Ver detalles de un evento.
+Prototipo: [ Prototipo HU02 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=210-311&t=zUJ9m3CsIy8iISaZ-0)
 
 | Criterio                | Categoría | Guía | Observación |
 |-------------------------|-------------|---------------|----------------|
