@@ -170,7 +170,7 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ### Revisión de historias de usuario
 - [Revisión H01-02](revisar_historia_usaurio12)
 - [Revisión H03-04](revisar_historia_usaurio34)
-- [Revisión H05-06](revisar_historia_usaurio56)
+- [Revisión H05-06](revisar_historia_usuario5_6)
 - [Revisión H07-08](revisar_historia_usaurio78)
 
 
