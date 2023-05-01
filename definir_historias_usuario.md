@@ -33,7 +33,7 @@
 |-------------------------|-------------|
 | HU03                    |Como usuario de EcoWeb, quiero poder pagar por un pedido que he realizado, utilizando diferentes métodos de pago y recibir una notificación de que mi pago ha sido efectuado con éxito. Debe haber una página de pago que incluya opciones para seleccionar el método de pago preferido y un botón para confirmar el pago.|
 | Criterios de aceptación |La página de pago debe mostrar múltiples opciones de métodos de pago, como tarjetas de crédito, débito, PayPal, entre otros; Debe haber un botón para confirmar el pago; Al confirmar el pago, se debe mostrar una notificación de éxito al usuario; Si el pago falla, se debe informar al usuario y ofrecer la posibilidad de intentar nuevamente o cambiar de método de pago; Los datos del pago deben ser almacenados de manera segura y cumplir con las regulaciones de privacidad.|
-| Prototipo               |[ Prototipo HU04 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)  |
+| Prototipo               |[ Prototipo HU03 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)  |
 
 #### Detalle HU04
 
