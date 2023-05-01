@@ -17,7 +17,7 @@
 |-------------------------|-------------|
 | HU01                    | Como usuario de ecoweb, quiero poder escribir una reseña de un producto o servicio que haya utilizado, para compartir mi experiencia con otros usuarios y ayudarles a tomar una decisión de compra más informada. Debe haber un formulario de reseña con campos obligatorios, como la calificación del producto/servicio y un espacio para escribir comentarios. También debe haber una opción para adjuntar fotos o videos que respalden la reseña. |
 | Criterios de aceptación | El formulario de reseña debe incluir campos obligatorios, como calificación del producto/servicio y espacio para escribir comentarios; Debe haber una opción para adjuntar fotos o videos que respalden la reseña; Al enviar la reseña, se debe mostrar un mensaje de confirmación al usuario; Debe haber un límite en el número de reseñas que un usuario puede enviar por producto/servicio. |
-| Prototipo               |             |
+| Prototipo | ![H01](https://user-images.githubusercontent.com/30379522/235472023-c5289db1-50da-4852-a01c-3cd696ef3611.png) |
 
 #### Detalle HU02
 
