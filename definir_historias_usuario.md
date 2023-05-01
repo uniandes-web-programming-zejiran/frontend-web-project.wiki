@@ -17,7 +17,7 @@
 |-------------------------|-------------|
 | HU01                    | Como usuario de ecoweb, quiero poder escribir una reseña de un producto o servicio que haya utilizado, para compartir mi experiencia con otros usuarios y ayudarles a tomar una decisión de compra más informada. Debe haber un formulario de reseña con campos obligatorios, como la calificación del producto/servicio y un espacio para escribir comentarios. También debe haber una opción para adjuntar fotos o videos que respalden la reseña. |
 | Criterios de aceptación | El formulario de reseña debe incluir campos obligatorios, como calificación del producto/servicio y espacio para escribir comentarios; Debe haber una opción para adjuntar fotos o videos que respalden la reseña; Al enviar la reseña, se debe mostrar un mensaje de confirmación al usuario; Debe haber un límite en el número de reseñas que un usuario puede enviar por producto/servicio. |
-| Prototipo | ![H01](https://user-images.githubusercontent.com/30379522/235472023-c5289db1-50da-4852-a01c-3cd696ef3611.png) |
+| Prototipo | ![H01](https://user-images.githubusercontent.com/30379522/235475441-ac8a97ef-e1f1-49a0-a6dc-8c7f24c456c4.png) |
 
 #### Detalle HU02
 
@@ -25,7 +25,7 @@
 |-------------------------|-------------|
 | HU02                    | Como usuario de ecoweb, quiero poder ver los detalles de un evento para decidir si quiero asistir o no. Debe haber una página de detalles de eventos que muestre información como el nombre, la descripción, la fecha, la hora, la ubicación y el costo del evento. También debe haber una sección para ver los comentarios y calificaciones de otros usuarios que han asistido al evento anteriormente. Se debe poder reservar un lugar en el evento y recibir un boleto de confirmación por correo electrónico. |
 | Criterios de aceptación | La página de detalles del evento debe mostrar información precisa sobre el evento, incluyendo el nombre, la descripción, la fecha, la hora, la ubicación y el costo; La sección de comentarios y calificaciones debe mostrar las reseñas de otros usuarios que han asistido al evento anteriormente, con la opción de ordenarlas por calificación o fecha; Los usuarios deben poder reservar un lugar en el evento desde la página de detalles, y recibir un boleto de confirmación por correo electrónico; Si se agota el espacio disponible para el evento, los usuarios deben ser notificados de que no se pueden reservar más lugares. |
-| Prototipo               |             |
+| Prototipo | ![H02](https://user-images.githubusercontent.com/30379522/235475510-e3653042-c359-442f-9c92-c302eceb61f3.png) |
 
 #### Detalle HU03
 
