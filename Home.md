@@ -185,6 +185,10 @@ Esta semana hicimos una reunión en equipo para hacer pair programming e impleme
 ## Semana 12
 
 ### Localización de Prototipos
+
+### HU03-04: Poder ver los detalles de un producto y poder pagar un producto.
+Prototipo localizado: [Prototipo HU03-04](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)
+
 #### HU05-06: Poder subir y leer ideas de otros usuarios - Modificar la información personal.
 Prototipo localizado: [Prototipo H05-06](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?type=design&node-id=0-1&t=Z9zlBgiQlwrT8Ebx-0)
 
