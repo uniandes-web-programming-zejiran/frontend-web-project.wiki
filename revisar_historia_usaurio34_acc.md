@@ -1,5 +1,5 @@
 #### Revisión HU0X: NOMBRE HU.
-Prototipo: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+Prototipo: [ Prototipo HU03 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)
 
 | Criterio                | Categoría | Guía | Observación |
 |-------------------------|-------------|---------------|----------------|
@@ -55,7 +55,7 @@ Prototipo: [ Prototipo HU07 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/
 |  |  | 4.1.3 Mensajes de estado | Cumple |
 
 #### Revisión HU0X: NOMBRE HU.
-Prototipo: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFoXdb66MkXCN/EcoWeb-Prototipos?node-id=0%3A1&t=OjWbtEDfehZpavmU-1)
+Prototipo: [ Prototipo HU04 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)
 
 | Criterio                | Categoría | Guía | Observación |
 |-------------------------|-------------|---------------|----------------|
