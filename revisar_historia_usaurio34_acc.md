@@ -1,4 +1,4 @@
-#### Revisión HU0X: NOMBRE HU.
+#### Revisión HU03: Poder pagar por un producto.
 Prototipo: [ Prototipo HU03 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)
 
 | Criterio                | Categoría | Guía | Observación |
@@ -54,7 +54,7 @@ Prototipo: [ Prototipo HU03 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/
 |  |  | 4.1.2 Nombre, rol, valor | Cumple |
 |  |  | 4.1.3 Mensajes de estado | Cumple |
 
-#### Revisión HU0X: NOMBRE HU.
+#### Revisión HU04: Poder ver los detalles de un producto.
 Prototipo: [ Prototipo HU04 ](https://www.figma.com/file/gEl071p2dYXzc8zRdHM399/Prototipo-Ecoweb-Consolidado?node-id=0-1&t=ynkK3AcnuQkKQUGS-0)
 
 | Criterio                | Categoría | Guía | Observación |
