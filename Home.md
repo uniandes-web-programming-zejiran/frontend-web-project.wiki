@@ -204,6 +204,14 @@ Prototipo localizado: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFo
 
 ## Semana 13
 
+### @zejiran
+#### HU01 - Escribir una reseña de un producto o servicio.
+<img width="961" alt="reviews" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/dffba6d7-25b1-4bfe-83a3-c4e3131aee18">
+
+#### HU02 - Ver detalles de un evento.
+<img width="953" alt="events" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/29ffd7ac-4a13-44b4-b0ce-987969201d52">
+
+
 ## Semana 14
 
 ## Semana 15
