@@ -211,12 +211,19 @@ Prototipo localizado: [ Prototipo HU08 ](https://www.figma.com/file/Vc6Sp48zfYFo
 #### HU02 - Ver detalles de un evento.
 <img width="953" alt="events" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/29ffd7ac-4a13-44b4-b0ce-987969201d52">
 
-
 ## Semana 14
+
+Se conectó el front junto al back. Además, se implementó routing con una barra de navegación y home page.
+
+<img width="1909" alt="home" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/039303c8-9153-4aa7-94dc-f37b0a23fb1f">
 
 ## Semana 15
 
+
+
 ## Semana 16
+
+
 
 
 
