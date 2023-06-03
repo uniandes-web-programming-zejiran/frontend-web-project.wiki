@@ -230,8 +230,6 @@ Se localizaron las historias de usuario:
 
 ## Semana 16
 
-
-
-
+Se añadió soporte a la aplicación web para que sea una PWA y funcione, incluso, sin internet.
 
 ***
