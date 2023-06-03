@@ -218,7 +218,14 @@ Se conectó el front junto al back. Además, se implementó routing con una barr
 <img width="1909" alt="home" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/039303c8-9153-4aa7-94dc-f37b0a23fb1f">
 
 ## Semana 15
+Se localizaron las historias de usuario:
 
+### @zejiran
+#### HU01 - Escribir una reseña de un producto o servicio.
+<img width="1896" alt="reviews-locate" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/da5c2319-3405-4388-97e6-65db91d75fb4">
+
+#### HU02 - Ver detalles de un evento.
+<img width="332" alt="events-locate" src="https://github.com/isis3710-uniandes/ISIS3710_202310_S1_E2_Back/assets/30379522/13d5f1b1-863d-4d0c-a977-0eb1bb82e608">
 
 
 ## Semana 16
